@@ -1,0 +1,104 @@
+%PDF-1.4
+%‚„œ”
+1 0 obj
+<< /Type /Catalog /Pages 2 0 R >>
+endobj
+2 0 obj
+<< /Type /Pages /Kids [4 0 R 6 0 R] /Count 2 >>
+endobj
+3 0 obj
+<< /F1 << /Type /Font /Subtype /Type1 /BaseFont /Helvetica /Encoding /WinAnsiEncoding >> /F2 << /Type /Font /Subtype /Type1 /BaseFont /Helvetica-Bold /Encoding /WinAnsiEncoding >> >>
+endobj
+4 0 obj
+<< /Type /Page /Parent 2 0 R /MediaBox [0 0 595 842] /Contents 5 0 R /Resources << /Font 3 0 R >> >>
+endobj
+5 0 obj
+<< /Length 4726 >>
+stream
+BT /F2 16 Tf 233.5 792.0 Td (HARIHARASUDHAN V) Tj ET
+BT /F1 9 Tf 158.0 769.6 Td (Erode - 638402 | +91 8946043575 | hariharasudhan.2k5@gmail.com) Tj ET
+50 749.0 m 545 749.0 l 0.5 w S
+BT /F2 12 Tf 50.0 741.0 Td (OBJECTIVE) Tj ET
+BT /F1 9.5 Tf 50.0 721.2 Td (ECE student with strong fundamentals in circuit design, embedded systems, and industrial automation.) Tj ET
+BT /F1 9.5 Tf 50.0 707.9 Td (Skilled in sensor interfacing, microcontrollers, and process optimization, with a passion for applying) Tj ET
+BT /F1 9.5 Tf 50.0 694.6 Td (core engineering skills in manufacturing, quality, and R&D roles.) Tj ET
+50 673.3 m 545 673.3 l 0.5 w S
+BT /F2 12 Tf 50.0 665.3 Td (EDUCATION) Tj ET
+BT /F2 9.5 Tf 50.0 645.5 Td (Bachelor of Technology in Electronics and Communication Engineering          2022 - Present) Tj ET
+BT /F1 9.5 Tf 50.0 632.2 Td (VIT University, Vellore                                                                                   CGPA: 9.39) Tj ET
+BT /F2 9.5 Tf 50.0 615.9 Td (HSC, Class XII                                                                                                          2022) Tj ET
+BT /F1 9.5 Tf 50.0 602.6 Td (Government Higher Secondary School, Doddampalayam.                                          96.1%) Tj ET
+BT /F2 9.5 Tf 50.0 586.3 Td (SSLC, Class X                                                                                                          2020) Tj ET
+BT /F1 9.5 Tf 50.0 573.0 Td (Government Higher Secondary School, Doddampalayam.                                          97.6%) Tj ET
+50 551.7 m 545 551.7 l 0.5 w S
+BT /F2 12 Tf 50.0 543.7 Td (SKILLS) Tj ET
+BT /F1 9.5 Tf 50.0 523.9 Td (Core Skills          : Embedded Systems Design, Digital Electronics, Analog Electronics, Microcontroller-8051) Tj ET
+BT /F1 9.5 Tf 50.0 510.6 Td (Hardware Prog.  : ALP\(8051\), Embedded C, Verilog HDL) Tj ET
+BT /F1 9.5 Tf 50.0 497.3 Td (Programming      : C, C++, Java, Python) Tj ET
+BT /F1 9.5 Tf 50.0 484.0 Td (Technologies       : ModelSim, NetSim, Quartus Prime, Proteus, Cadence Virtuoso, Arduino, ESP8266, FPGA,) Tj ET
+BT /F1 9.5 Tf 50.0 470.7 Td (                              Tkinter \(Python\)) Tj ET
+BT /F1 9.5 Tf 50.0 457.4 Td (Languages           : Tamil, English) Tj ET
+50 436.1 m 545 436.1 l 0.5 w S
+BT /F2 12 Tf 50.0 428.1 Td (INTERNSHIP EXPERIENCE) Tj ET
+BT /F2 9.5 Tf 50.0 408.3 Td (Embedded Intern | Honeywell Aerospace Technologies | Jan 2026 - July 2026) Tj ET
+BT /F1 9.5 Tf 50.0 395.0 Td (Bengaluru, Karnataka, India \(On-site\)) Tj ET
+BT /F1 9.5 Tf 60.0 379.7 Td (*  Completed Aerospace Ground School Training, gaining foundational knowledge in aerospace) Tj ET
+BT /F1 9.5 Tf 60.0 366.4 Td (   systems and standards.) Tj ET
+BT /F1 9.5 Tf 60.0 353.1 Td (*  Developed 2 internal tools for the team using Python and Tkinter, improving workflow efficiency.) Tj ET
+BT /F1 9.5 Tf 60.0 339.8 Td (*  Worked with C, C++, and Python in an embedded systems and aerospace engineering environment.) Tj ET
+BT /F1 9.5 Tf 60.0 326.5 Td (*  Contributed to learning-driven projects and developed practical skills in a professional R&D setting.) Tj ET
+50 305.2 m 545 305.2 l 0.5 w S
+BT /F2 12 Tf 50.0 297.2 Td (PROJECT WORK) Tj ET
+BT /F2 9.5 Tf 50.0 277.4 Td (Smart Car Parking System | April 2024) Tj ET
+BT /F1 9.5 Tf 60.0 264.1 Td (*  Developed a microcontroller-based parking system using 8051 and Assembly-level programming.) Tj ET
+BT /F1 9.5 Tf 60.0 250.8 Td (*  It has a feature of showing number of empty slots in the LCD display.) Tj ET
+BT /F2 9.5 Tf 50.0 233.5 Td (Microwave Oven Simulation Project | Jan - Feb 2025) Tj ET
+BT /F1 9.5 Tf 60.0 220.2 Td (*  PIC16F877A, Embedded C, MPLAB X IDE, XC8 Compiler, PICSIMLab, PICGenios.) Tj ET
+BT /F1 9.5 Tf 60.0 206.9 Td (*  Built a working simulation on PIC16F877A using Embedded C, MPLAB X, PICSIMLab, and PICGenios board.) Tj ET
+BT /F2 9.5 Tf 50.0 189.6 Td (IoT-Based Smart Monitoring & Control System - NodeMCU ESP8266 | April 2024 - May 2024) Tj ET
+BT /F1 9.5 Tf 60.0 176.3 Td (*  ESP8266, Embedded C, HTML, JS, WebSocket, LittleFS.) Tj ET
+BT /F1 9.5 Tf 60.0 163.0 Td (*  Designed a 5-in-1 smart IoT solution \(light, plant watering, parking, water level, weather\) using) Tj ET
+BT /F1 9.5 Tf 60.0 149.7 Td (   NodeMCU ESP8266.) Tj ET
+BT /F1 9.5 Tf 60.0 136.4 Td (*  Enabled real-time updates with WebSocket/SSE, hosted UI on LittleFS, and integrated sensors) Tj ET
+BT /F1 9.5 Tf 60.0 123.1 Td (   \(DHT11, IR, MQ2\).) Tj ET
+BT /F2 9.5 Tf 50.0 105.8 Td (Emergency Alert Chat System Using LoRa | Aug 2025 - Oct 2025) Tj ET
+BT /F1 9.5 Tf 60.0 92.5 Td (*  Built a real-time LoRa-based alert/chat system with ESP8266, captive portal UI, OLED message) Tj ET
+BT /F1 9.5 Tf 60.0 79.2 Td (   display, and ACK logic.) Tj ET
+endstream
+endobj
+6 0 obj
+<< /Type /Page /Parent 2 0 R /MediaBox [0 0 595 842] /Contents 7 0 R /Resources << /Font 3 0 R >> >>
+endobj
+7 0 obj
+<< /Length 1138 >>
+stream
+BT /F1 9.5 Tf 60.0 792.0 Td (*  Enabled long-range emergency messaging using LoRa with real-time display and acknowledgment) Tj ET
+BT /F1 9.5 Tf 60.0 778.7 Td (   via OLED and button.) Tj ET
+50 757.4 m 545 757.4 l 0.5 w S
+BT /F2 12 Tf 50.0 749.4 Td (ACHIEVEMENTS) Tj ET
+BT /F2 9.5 Tf 60.0 729.6 Td (*  Merit scholarship under STARS scheme 2022) Tj ET
+BT /F1 9.5 Tf 60.0 716.3 Td (   Admitted under the STARS Scheme with full fee waiver to pursue B.Tech \(ECE\) in VIT, Vellore.) Tj ET
+BT /F1 9.5 Tf 60.0 703.0 Td (*  Secured district first in my class XII, studied in Government School.) Tj ET
+50 681.7 m 545 681.7 l 0.5 w S
+BT /F2 12 Tf 50.0 673.7 Td (INTERNSHIPS AND CERTIFICATIONS) Tj ET
+BT /F1 9.5 Tf 60.0 653.9 Td (*  Embedded Intern - Honeywell Aerospace Technologies, Bengaluru, Karnataka \(Jan 2026 - July 2026\)) Tj ET
+BT /F1 9.5 Tf 60.0 640.6 Td (*  Internet of Things - Pantech e Learning Pvt Ltd, Chennai.) Tj ET
+BT /F1 9.5 Tf 60.0 627.3 Td (*  Embedded Systems - Academor Education, Bengaluru, Karnataka.) Tj ET
+BT /F1 9.5 Tf 60.0 614.0 Td (*  Embedded Systems - Emertxe Information Technologies, Bangalore, Karnataka.) Tj ET
+endstream
+endobj
+xref
+0 8
+0000000000 65535 f 
+0000000015 00000 g 
+0000000064 00000 g 
+0000000127 00000 g 
+0000000325 00000 g 
+0000000441 00000 g 
+0000005219 00000 g 
+0000005335 00000 g 
+trailer
+<< /Size 8 /Root 1 0 R >>
+startxref
+6525
+%%EOF
